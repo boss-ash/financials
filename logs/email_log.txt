@@ -1,0 +1,10 @@
+2025-09-23 01:19:13 - Email sent to: admin@financials.com | Subject: Your 2FA PIN Code - Hotel Financial Management
+2025-09-23 01:23:45 - Email sent to: test@example.com | Subject: Your 2FA PIN Code - Hotel Financial Management
+2025-09-23 01:24:09 - Email sent to: test@example.com | Subject: Your 2FA PIN Code - Hotel Financial Management
+2025-09-23 01:24:15 - Email sent to: test@example.com | Subject: Your 2FA PIN Code - Hotel Financial Management
+2025-09-23 01:24:16 - Email sent to: test@example.com | Subject: Your 2FA PIN Code - Hotel Financial Management
+2025-09-23 01:24:17 - Email sent to: test@example.com | Subject: Your 2FA PIN Code - Hotel Financial Management
+2025-09-23 01:24:17 - Email sent to: test@example.com | Subject: Your 2FA PIN Code - Hotel Financial Management
+2025-09-23 01:24:36 - Email sent to: test@example.com | Subject: Your 2FA PIN Code - Hotel Financial Management
+2025-09-23 01:24:38 - Email sent to: test@example.com | Subject: Your 2FA PIN Code - Hotel Financial Management
+2025-09-23 01:24:45 - Email sent to: test@example.com | Subject: Your 2FA PIN Code - Hotel Financial Management

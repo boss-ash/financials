@@ -1,0 +1,41 @@
+
+INSERT INTO accounts_payable 
+(vendor_name, invoice_number, amount, paid_amount, due_date, status)
+VALUES
+('ABC Supplies', 'INV-1001', 5000.00, 0.00, '2025-09-10', 'open'),
+('XYZ Traders', 'INV-1002', 2500.00, 1000.00, '2025-09-15', 'partial'),
+('Hotel Linen Co.', 'INV-1003', 12000.00, 12000.00, '2025-08-20', 'paid'),
+('Fresh Foods', 'INV-1004', 3000.00, 0.00, '2025-07-30', 'open'),
+('Metro Office Supplies', 'INV-1005', 4500.00, 2000.00, '2025-10-05', 'partial'),
+
+-- Mga overdue > 90 days
+('Global Tech Parts', 'INV-1006', 8000.00, 0.00, '2025-05-20', 'overdue'),
+('Green Market Produce', 'INV-1007', 2200.00, 500.00, '2025-04-15', 'overdue'),
+('Oceanic Paper Co.', 'INV-1008', 15000.00, 0.00, '2025-03-01', 'overdue'),
+('Sunrise Cleaning Services', 'INV-1009', 3600.00, 1000.00, '2025-02-10', 'overdue'),
+('Prime Furniture', 'INV-1010', 9800.00, 5000.00, '2025-01-05', 'overdue');
+
+
+INSERT INTO accounts_receivable 
+(customer_name, invoice_number, amount, paid_amount, due_date, status)
+VALUES
+('Juan Dela Cruz', 'RCV-1001', 12000.00, 0.00, '2025-09-25', 'open'),
+('Maria Santos', 'RCV-1002', 8000.00, 2000.00, '2025-09-20', 'partial'),
+('Acme Corp.', 'RCV-1003', 5000.00, 5000.00, '2025-08-30', 'paid'),
+('XYZ Company', 'RCV-1004', 15000.00, 0.00, '2025-09-30', 'open'),
+
+-- Mga overdue > 90 days
+('Pedro Ramirez', 'RCV-1005', 6000.00, 1000.00, '2025-05-10', 'overdue'),
+('Global Trading Inc.', 'RCV-1006', 9500.00, 0.00, '2025-04-18', 'overdue'),
+('Sunrise Retail', 'RCV-1007', 7200.00, 3000.00, '2025-03-25', 'overdue'),
+('Metro Builders', 'RCV-1008', 15000.00, 5000.00, '2025-02-12', 'overdue'),
+('Tech Solutions Ltd.', 'RCV-1009', 11000.00, 0.00, '2025-01-28', 'overdue');
+
+INSERT INTO accounts_receivable 
+(customer_name, invoice_number, amount, paid_amount, due_date, status)
+VALUES
+('Test Client 60A', 'RCV-2001', 12000.00, 0.00, '2025-07-10', 'open'),
+('Test Client 60B', 'RCV-2002', 12000.00, 0.00, '2025-07-25', 'partial');
+
+
+
